@@ -1,0 +1,14 @@
+# Utily: every version with its channel and status, and the newest released version per channel.
+# Written by new-version.mjs. Details of a version: <version>/index.yml.
+
+name: Utily
+modrinth: utily
+latest:
+  stable: "1.0.0"
+  beta: null
+  alpha: null
+versions:
+- version: "1.0.0"
+  channel: stable
+  status: released
+  published: "2026-11-25"

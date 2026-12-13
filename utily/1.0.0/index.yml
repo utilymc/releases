@@ -1,0 +1,53 @@
+# Utily 1.0.0. Written by new-version.mjs: size and SHA-256 come from the jars in this folder,
+# notes and images from the files next to it. Run it again after changing them.
+
+version: "1.0.0"
+channel: stable
+status: released
+published: "2026-11-25"
+loaders:
+- fabric
+minecraft:
+- "1.21.11"
+- "26.1.2"
+- "26.2"
+- "26.3"
+files:
+- file: utily-fabric-1.21.11-1.0.0.jar
+  minecraft: "1.21.11"
+  loader: fabric
+  size: 8279443
+  sha256: "de471e892d257d6b5ca457f708d9e9829e9ac9d74d4cf3bd2e72b0a060fc4a46"
+- file: utily-fabric-26.1.2-1.0.0.jar
+  minecraft: "26.1.2"
+  loader: fabric
+  size: 8268124
+  sha256: "c7c105a970a03c3641dedca124af75d3f276cfe5c5f9e256b443dd49d7ee2d99"
+- file: utily-fabric-26.2-1.0.0.jar
+  minecraft: "26.2"
+  loader: fabric
+  size: 8267632
+  sha256: "532a63eb6c902c99cc7be0fc46e13649eba6e4eb3517134ff167dd788bb8aaa5"
+- file: utily-fabric-26.3-1.0.0.jar
+  minecraft: "26.3"
+  loader: fabric
+  size: 8268443
+  sha256: "9161ab29bf74e987576c323315d38715530976b08203ebb3f19604f4869e49a4"
+notes:
+- en_us
+- de_de
+- fr_fr
+images:
+- en_us.api.webp
+- en_us.banner.webp
+- en_us.hud.webp
+- en_us.index.webp
+- en_us.inventory.webp
+- en_us.menu.webp
+- en_us.mods.webp
+- en_us.notes.webp
+- en_us.profiles.webp
+- en_us.sandbox.webp
+- en_us.storage.webp
+- en_us.themes.webp
+- en_us.view.webp
