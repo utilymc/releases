@@ -3,8 +3,8 @@
 
 version: "0.1.0"
 channel: alpha
-status: unreleased
-published: null
+status: released
+published: "2026-12-13"
 loaders:
 - fabric
 minecraft:
@@ -26,7 +26,97 @@ minecraft:
 - "26.2"
 - "26.3"
 - "26.4"
-files: []
+files:
+- file: utily-shield-fabric-1.21-0.1.0.jar
+  minecraft: "1.21"
+  loader: fabric
+  size: 936520
+  sha256: "14fc8bddcff4e3ec160b61b414470d91c2e3b2a7ec38905632c7dbbb7b727d0d"
+- file: utily-shield-fabric-1.21.1-0.1.0.jar
+  minecraft: "1.21.1"
+  loader: fabric
+  size: 936523
+  sha256: "8261c6c84dead41c412f5757309f2c80bdc8754d6a37e66a72925faee2896985"
+- file: utily-shield-fabric-1.21.2-0.1.0.jar
+  minecraft: "1.21.2"
+  loader: fabric
+  size: 936529
+  sha256: "cd3b9e3d0a02f4527457436d3c8f5f8b69c52be6838d85d94f4e0aa3c8042fd2"
+- file: utily-shield-fabric-1.21.3-0.1.0.jar
+  minecraft: "1.21.3"
+  loader: fabric
+  size: 936530
+  sha256: "2d885c44c728f489684e10303fb6f574b068c35023edc8476b0336bc8b303bc1"
+- file: utily-shield-fabric-1.21.4-0.1.0.jar
+  minecraft: "1.21.4"
+  loader: fabric
+  size: 936530
+  sha256: "0cd83cd5334f2ad59c0fa8fc42251fcefd4e5d853cd420425eaf53c5b6cbbceb"
+- file: utily-shield-fabric-1.21.5-0.1.0.jar
+  minecraft: "1.21.5"
+  loader: fabric
+  size: 936530
+  sha256: "31939433d758e24b232892260964e116f1d2e8624ecd99207b39ac0e06a403f8"
+- file: utily-shield-fabric-1.21.6-0.1.0.jar
+  minecraft: "1.21.6"
+  loader: fabric
+  size: 936530
+  sha256: "30de23746548ee5621ae8a864768ed6d87c7f5ff394901ae2ddba95303d34b52"
+- file: utily-shield-fabric-1.21.7-0.1.0.jar
+  minecraft: "1.21.7"
+  loader: fabric
+  size: 936527
+  sha256: "c46f9d0f64c71a32909621a4347d3f04624885c9301b6b8de5805d62bb794e91"
+- file: utily-shield-fabric-1.21.8-0.1.0.jar
+  minecraft: "1.21.8"
+  loader: fabric
+  size: 936530
+  sha256: "f2c32d57fab16de7b9c281c808064a69a795e326491b966f17aba04fba00367a"
+- file: utily-shield-fabric-1.21.9-0.1.0.jar
+  minecraft: "1.21.9"
+  loader: fabric
+  size: 936530
+  sha256: "8c4075f0a6859c46c08bc220ada84bb1923ab784c0f87abae8198574b573a578"
+- file: utily-shield-fabric-1.21.10-0.1.0.jar
+  minecraft: "1.21.10"
+  loader: fabric
+  size: 936529
+  sha256: "96263ee874c50a2f8dbfd20bbbdbfc7f41613c934a4a96e567294a71d117d185"
+- file: utily-shield-fabric-1.21.11-0.1.0.jar
+  minecraft: "1.21.11"
+  loader: fabric
+  size: 936531
+  sha256: "77e212606ce41862e472943effa6b25f1a08fb1b071849c20528d6274c45d128"
+- file: utily-shield-fabric-26.1-0.1.0.jar
+  minecraft: "26.1"
+  loader: fabric
+  size: 936340
+  sha256: "3183eb53bb51fcfd755ebb0337c6e5ae9b3f8bd5a8e237ebfbffee3706c45ffe"
+- file: utily-shield-fabric-26.1.1-0.1.0.jar
+  minecraft: "26.1.1"
+  loader: fabric
+  size: 936344
+  sha256: "7a06951bfff4f9ca724d1f0d1234e1ee6e684ad1f4acec29b78214c5e38ae97a"
+- file: utily-shield-fabric-26.1.2-0.1.0.jar
+  minecraft: "26.1.2"
+  loader: fabric
+  size: 936342
+  sha256: "27ea0ae98d8c9c3bd1785e5df4a477a6e19a1893b69b054040f07990e927f67b"
+- file: utily-shield-fabric-26.2-0.1.0.jar
+  minecraft: "26.2"
+  loader: fabric
+  size: 936340
+  sha256: "638c381df8e9548457f09ceedb28c05f08ba175e192d413e13bf52fde310afc2"
+- file: utily-shield-fabric-26.3-0.1.0.jar
+  minecraft: "26.3"
+  loader: fabric
+  size: 936340
+  sha256: "6c420847b22a29ab8ef17ce3a8067792123526fce8047c6a76b3e9baee3307ec"
+- file: utily-shield-fabric-26.4-0.1.0.jar
+  minecraft: "26.4"
+  loader: fabric
+  size: 936340
+  sha256: "a8b5d3faeb4a00c82408cccd654eb307a361c955d60e822234a0edf9165b826f"
 notes:
 - en_us
 - de_de

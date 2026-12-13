@@ -6,9 +6,9 @@ modrinth: utily-shield
 latest:
   stable: null
   beta: null
-  alpha: null
+  alpha: "0.1.0"
 versions:
 - version: "0.1.0"
   channel: alpha
-  status: unreleased
-  published: null
+  status: released
+  published: "2026-12-13"
