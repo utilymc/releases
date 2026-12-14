@@ -6,8 +6,12 @@ modrinth: utily-shield
 latest:
   stable: null
   beta: null
-  alpha: "0.1.0"
+  alpha: "0.1.1"
 versions:
+- version: "0.1.1"
+  channel: alpha
+  status: released
+  published: "2026-12-14"
 - version: "0.1.0"
   channel: alpha
   status: released
